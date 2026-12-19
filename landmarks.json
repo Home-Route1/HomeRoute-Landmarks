@@ -26,6 +26,64 @@
           "note": "straight on; outer edges of the outer columns, ground to the top of the attic; people in front of the column bases"
         }
       ]
+    },
+    {
+      "wikidata": "Q151897",
+      "name": "Reichstagsgebäude, Berlin",
+      "facades": [
+        {
+          "side": "west, towards Platz der Republik",
+          "facing_deg": 270,
+          "file": "File:Deutscher Bundestag Front (27387300100).jpg",
+          "licence": "CC BY 2.0",
+          "author": "Laura Hoffmann",
+          "corners": [[0.0849, 0.8093], [0.8831, 0.8093], [0.8831, 0.3726], [0.0849, 0.3726]],
+          "top_m": 40.4,
+          "note": "straight on from the lawn, against the light; outer edges of the corner towers, ground to the top of the corner towers (the dome above is left out); flags and two trees in front of the right part"
+        }
+      ]
+    },
+    {
+      "wikidata": "Q702548",
+      "name": "Konzerthaus Berlin",
+      "facades": [
+        {
+          "side": "east, towards Gendarmenmarkt",
+          "facing_deg": 90,
+          "file": "File:150418 Konzerthaus Berlin.jpg",
+          "licence": "CC BY 3.0 de",
+          "author": "Ansgar Koreng",
+          "corners": [[0.0906, 0.9047], [0.9188, 0.9047], [0.9188, 0.238], [0.0906, 0.238]],
+          "top_m": 34.7,
+          "note": "straight on; outer edges of the side wings, ground to the base of the upper pediment; the Schiller monument and the stairs are in front"
+        }
+      ]
+    },
+    {
+      "wikidata": "Q321229",
+      "name": "Holstentor, Lübeck",
+      "facades": [
+        {
+          "side": "west, the field side",
+          "facing_deg": 270,
+          "file": "File:Lübeck, das Holstentor-2.JPG",
+          "licence": "CC BY 4.0",
+          "author": "Dguendel",
+          "corners": [[0.3331, 0.9249], [0.8094, 0.9249], [0.8094, 0.4037], [0.3331, 0.4037]],
+          "top_m": 28.9,
+          "note": "straight on; outer edges of the two towers, ground to the top of the stepped gable (the tower roofs are roofs)"
+        },
+        {
+          "side": "east, the city side",
+          "facing_deg": 90,
+          "file": "File:Lübeck - Holstentor (31142825625).jpg",
+          "licence": "CC BY 2.0",
+          "author": "Fred Romero",
+          "corners": [[0.0688, 0.9316], [0.6781, 0.9223], [0.6638, 0.4869], [0.095, 0.426]],
+          "top_m": 20.0,
+          "note": "taken a little from the left (south-east); outer edges of the towers, ground to the eaves; people in front"
+        }
+      ]
     }
   ]
 }

@@ -25,7 +25,7 @@ The photos stay on Wikimedia Commons; this repository holds none of them. Each p
 licence and author, and the game reads both from Commons again every time it downloads a photo.
 The game credits each photo it uses, with its author, licence and Commons page.
 
-- Used: CC0, public domain, CC BY 2.0, 3.0 and 4.0.
+- Used: CC0, public domain, CC BY 2.0, 3.0, 3.0 DE (the German port) and 4.0.
 - Not used for now: CC BY-SA. A texture made from such a photo would have to be shared under the
   same licence. The project decides this before any CC BY-SA photo is used.
 - Never used: anything with NC (non-commercial) or ND (no derivatives), and anything without a
