@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "landmarks": [
+    {
+      "wikidata": "Q82425",
+      "name": "Brandenburger Tor, Berlin",
+      "facades": [
+        {
+          "side": "east, towards Pariser Platz",
+          "facing_deg": 90,
+          "file": "File:Berlijn-Dorotheenstadt, de Brandenburger Tor Dm09065019 vanaf het Pariser Platz IMG 1932 2026-05-24 08.53.jpg",
+          "licence": "CC BY 4.0",
+          "author": "Michielverbeek",
+          "corners": [[0.1602, 0.8229], [0.7161, 0.8202], [0.7161, 0.2774], [0.1602, 0.2066]],
+          "top_m": 20.7,
+          "note": "taken from the south-east: the left half is nearer; outer edges of the outer columns, ground to the top of the attic"
+        },
+        {
+          "side": "west, towards Straße des 17. Juni",
+          "facing_deg": 270,
+          "file": "File:Berlin Brandenburg Gate (28688233791).jpg",
+          "licence": "CC0",
+          "author": "Gary Todd",
+          "corners": [[0.1487, 0.8898], [0.7951, 0.8898], [0.7951, 0.3066], [0.1487, 0.3066]],
+          "top_m": 20.7,
+          "note": "straight on; outer edges of the outer columns, ground to the top of the attic; people in front of the column bases"
+        }
+      ]
+    }
+  ]
+}

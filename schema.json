@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HomeRoute landmark photos",
+  "type": "object",
+  "required": ["version", "landmarks"],
+  "properties": {
+    "version": {"const": 1},
+    "landmarks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["wikidata", "facades"],
+        "properties": {
+          "wikidata": {"type": "string", "pattern": "^Q[0-9]+$", "description": "the Wikidata item; the game finds the landmark's buildings by the OSM tag wikidata=<this>"},
+          "name": {"type": "string", "description": "for people reading the list; not used by the game"},
+          "facades": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["facing_deg", "file", "corners", "top_m"],
+              "properties": {
+                "side": {"type": "string"},
+                "facing_deg": {"type": "number", "minimum": 0, "maximum": 360, "description": "compass direction the facade looks towards (0 north, 90 east); rough is enough, the game snaps it to the building's outline"},
+                "file": {"type": "string", "pattern": "^File:", "description": "the Wikimedia Commons file"},
+                "licence": {"type": "string", "description": "for people reading the list; the game reads the licence from Commons again"},
+                "author": {"type": "string", "description": "for people reading the list; the game reads the author from Commons again"},
+                "corners": {
+                  "type": "array", "minItems": 4, "maxItems": 4,
+                  "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0, "maximum": 1}},
+                  "description": "the facade's corners in the photo as fractions of its width and height (0,0 top left): bottom left, bottom right, top right, top left, as seen facing the facade"
+                },
+                "top_m": {"type": "number", "exclusiveMinimum": 0, "description": "height of the photo's top edge above the ground, metres"},
+                "note": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
