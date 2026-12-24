@@ -84,6 +84,68 @@
           "note": "taken a little from the left (south-east); outer edges of the towers, ground to the eaves; people in front"
         }
       ]
+    },
+    {
+      "wikidata": "Q4176",
+      "name": "Kölner Dom",
+      "facades": [
+        {
+          "side": "west, towards the cathedral square",
+          "facing_deg": 270,
+          "file": "File:Kölner Dom.jpg",
+          "licence": "CC BY 3.0",
+          "author": "Tobi 87",
+          "corners": [[0.0103, 0.9104], [1.0, 0.9075], [0.7539, 0.0902], [0.2569, 0.0916]],
+          "top_m": 116.0,
+          "note": "straight on from the square, looking up steeply; outer faces of the two towers without their side buttresses, ground (behind the people) to 116 m on the towers' west wall, worked out from the camera's focal length and pitch; the bottom right corner lies about 1.5 m outside the photo and is set on its edge; people in front of the portals"
+        }
+      ]
+    },
+    {
+      "wikidata": "Q679491",
+      "name": "Rheinturm, Düsseldorf",
+      "facades": [
+        {
+          "side": "north",
+          "facing_deg": 0,
+          "file": "File:Düsseldorf-Ministerium-Rheinturm-Polizei-2025.png",
+          "licence": "CC0",
+          "author": "Solches",
+          "corners": [[0.5893, 0.4179], [0.6009, 0.4179], [0.5944, 0.1745], [0.5829, 0.1745]],
+          "top_m": 196.5,
+          "note": "taken from far along a street under an overcast sky; a strip of even width along the tower's axis (the shaft narrows upwards, a strip as wide as its foot would show sky), from above the trees that hide its lowest 25 m to the top of the upper platform, so everything sits a little too low and the head is about a seventh too tall; the mast and antenna above are left out; two thin tram wires cross the shaft"
+        },
+        {
+          "side": "east",
+          "facing_deg": 90,
+          "file": "File:Düsseldorf-Ministerium-Rheinturm-Polizei-2025.png",
+          "licence": "CC0",
+          "author": "Solches",
+          "corners": [[0.5893, 0.4179], [0.6009, 0.4179], [0.5944, 0.1745], [0.5829, 0.1745]],
+          "top_m": 196.5,
+          "note": "the same strip of the same photo: the tower is round"
+        },
+        {
+          "side": "south",
+          "facing_deg": 180,
+          "file": "File:Düsseldorf-Ministerium-Rheinturm-Polizei-2025.png",
+          "licence": "CC0",
+          "author": "Solches",
+          "corners": [[0.5893, 0.4179], [0.6009, 0.4179], [0.5944, 0.1745], [0.5829, 0.1745]],
+          "top_m": 196.5,
+          "note": "the same strip of the same photo: the tower is round"
+        },
+        {
+          "side": "west",
+          "facing_deg": 270,
+          "file": "File:Düsseldorf-Ministerium-Rheinturm-Polizei-2025.png",
+          "licence": "CC0",
+          "author": "Solches",
+          "corners": [[0.5893, 0.4179], [0.6009, 0.4179], [0.5944, 0.1745], [0.5829, 0.1745]],
+          "top_m": 196.5,
+          "note": "the same strip of the same photo: the tower is round"
+        }
+      ]
     }
   ]
 }
